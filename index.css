@@ -116,6 +116,15 @@ button {
     gap: 10px;
 }
 
+.social-buttons a {
+    color: black;
+    text-decoration: none;
+}
+
+.social-buttons a:visited {
+    color: black;
+}
+
 .introduction a {
     font-size: clamp(20px, 3vw, 40px);
     margin-top: 5px;
@@ -162,6 +171,7 @@ button {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: start;
+    justify-items: center;
     gap: 25px;
     max-width: 1600px;
     margin: 0 auto;
