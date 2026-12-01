@@ -1,0 +1,127 @@
+/* Body Code */
+
+body {
+    background-color: #3e2723;
+    margin: 0px;
+    gap: 0px;
+}
+
+
+div.mycontainer div.intro {
+  width:  40%;
+  height: 85vh;
+  float: left;
+  font-family: "Lucida Console";
+  color: #3E2723;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; 
+  padding-left: 150px;     
+  text-align: left;        
+}
+
+/* Dropdown Code */
+
+div.navbar {
+  background-color: #f4c9d6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0px;
+}
+
+div.navbar button {
+  color: #3E2723;
+  background-color: transparent;
+  font-family: 'DynaPuff';
+  border: 2px solid #3E2723;
+  font-size: 18px;
+  margin-left: 15px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 20px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+div.navbar button:hover {
+  background-color: #eda4bd;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.6);
+}
+
+/* Title */
+
+div.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-family: 'DynaPuff';
+  font-size: 90px;
+  color: #eda4bd;
+}
+
+/* Video */
+
+div.video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 70px;
+}
+
+div.video iframe {
+  width: 60%;
+  height: auto;
+  border: none;
+}
+
+/* Description */
+
+.description {
+  align-items: left;
+  justify-content: left;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.description h3 {
+  font-family: 'DynaPuff';
+  font-size: 40px;
+  color: #eda4bd;
+  padding: 0px;
+}
+
+.description p {
+  font-family: 'Darker Grotesque';
+  font-size: 35px;
+  color: white;
+}
+
+.description li {
+  font-family: 'Darker Grotesque';
+  font-size: 35px;
+  color: white;
+}
+
+.description button {
+  font-family: 'Darker Grotesque';
+  font-size: 35px;
+  color: white;
+  background-color: transparent;
+  padding: 10px;
+}
+
+.description button:hover {
+  box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.19);
+  border-color: white;
+  cursor: pointer;
+}
+
