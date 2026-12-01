@@ -79,7 +79,7 @@ div.video {
 
 div.video iframe {
   width: 60%;
-  height: auto;
+  height: 16/9;
   border: none;
 }
 
