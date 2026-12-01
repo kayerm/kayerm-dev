@@ -49,37 +49,37 @@ document.getElementById('github-btn').addEventListener('click', () => {
 // Learn more about Full Stack Flush
 
 document.getElementById('full-stack-flush').addEventListener('click', () => {
-    window.location.href = 'projects/full-stack-flush/full-stack-flush.html'
+    window.location.href = 'projects/full-stack-flush.html'
 });
 
 // Learn more about Intellicards
 
 document.getElementById('intellicards').addEventListener('click', () => {
-    window.location.href = 'projects/intellicards/intellicards.html'
+    window.location.href = 'projects/intellicards.html'
 });
 
 // Learn more about Tidy Trader
 
 document.getElementById('tidy-trader').addEventListener('click', () => {
-    window.location.href = 'projects/tidy-trader/tidy-trader.html'
+    window.location.href = 'projects/tidy-trader.html'
 });
 
 // Learn more about Demeter's Garden
 
 document.getElementById('demeters-garden').addEventListener('click', () => {
-    window.location.href = 'projects/demeters-garden/demeters-garden.html'
+    window.location.href = 'projects/demeters-garden.html'
 });
 
 // Learn more about Mileage Calculator
 
 document.getElementById('mileage-calculator').addEventListener('click', () => {
-    window.location.href = 'projects/mileage-calculator/mileage-calculator.html'
+    window.location.href = 'projects/mileage-calculator.html'
 });
 
 // Learn more about Doxie Dungeons
 
 document.getElementById('doxie-dungeons').addEventListener('click', () => {
-    window.location.href = 'projects/doxie-dungeons/doxie-dungeons.html'
+    window.location.href = 'projects/doxie-dungeons.html'
 });
 
 // Learn more about Winnipeg Free Press document 
