@@ -65,7 +65,20 @@
 
 </div>
 
-<script src="projects.js"></script>
+<script>
+    document.getElementById('aboutme-btn').addEventListener('click', () => {
+        window.location.href = '../index.html#aboutme'
+    });
+    document.getElementById('projects-btn').addEventListener('click', () => {
+        window.location.href = '../index.html#projects'
+    });
+    document.getElementById('mentions-btn').addEventListener('click', () => {
+        window.location.href = '../index.html#mentions'
+    });
+    document.getElementById('mileage-calculator-direct')?.addEventListener('click', () => {
+        window.open('https://github.com/kayerm/mileage_calculator', '_blank');
+    });
+</script>
 
 </body>
 </html>

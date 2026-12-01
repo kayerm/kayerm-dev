@@ -18,12 +18,13 @@ document.addEventListener('DOMContentLoaded', () => {
         window.location.href = '../index.html#mentions'
     });
 
-    document.getElementById('mileage-calculator-direct').addEventListener('click', () => {
-        window.open('https://github.com/kayerm/mileage_calculator', '_blank');
-    });
-
     document.getElementById('full-stack-flush-direct').addEventListener('click', () => {
         window.open('https://github.com/DarianHamel/Full-Stack-Flush', '_blank');
     });
+
+    document.getElementById('mileage-calculator-direct')?.addEventListener('click', () => {
+        window.open('https://github.com/kayerm/mileage_calculator', '_blank');
+    });
+
 
 });
