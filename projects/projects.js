@@ -1,19 +1,19 @@
 // About Me button
 
 document.getElementById('aboutme-btn').addEventListener('click', () => {
-    window.location.href = '../../main.html#aboutme'
+    window.location.href = '../../index.html#aboutme'
 });
 
 // Projects button
 
 document.getElementById('projects-btn').addEventListener('click', () => {
-    window.location.href = '../../main.html#projects'
+    window.location.href = '../../index.html#projects'
 });
 
 // Mentions button 
 
 document.getElementById('mentions-btn').addEventListener('click', () => {
-    window.location.href = '../../main.html#mentions'
+    window.location.href = '../../index.html#mentions'
 });
 
 document.addEventListener('DOMContentLoaded', () => {
