@@ -130,15 +130,20 @@ button {
     margin-top: 5px;
 }
 
-.social-buttons button {
+.social-buttons a {
     font-size: clamp(18px, 2.5vw, 35px);
     margin-right: 10px;
     background-color: transparent;
-    font-family: 'Darker Grotesque';
+    font-family: 'Darker Grotesque', sans-serif;
     border: none;
+    padding-bottom: 11px;
 }
 
-.social-buttons button:hover {
+.social-buttons i {
+    font-size: clamp(18px, 2.5vw, 35px);
+}
+
+.social-buttons a:hover {
     color: white;
 }
 
@@ -357,6 +362,7 @@ button {
     height: auto;
     object-fit: cover;
     border-radius: 5px;
+    border: 1px solid #3e2723;
 }
 
 .about-me-content {
@@ -369,7 +375,7 @@ button {
     text-align: left;
     font-size: 30px;
     font-family: 'Darker Grotesque';
-    border-bottom: 1px solid white;
+    border-bottom: 1px solid #3e2723;
     padding-bottom: 10px;;
 }
 
@@ -388,7 +394,12 @@ button {
 .about-me-socials a {
     color: black;
     text-decoration: none;
-    font-size: 30px;
+    font-size: 25px;
+}
+
+.about-me-socials i {
+    font-size: 25px;
+    padding-top: 7px;
 }
 
 .about-me-socials a:visited {
@@ -653,7 +664,7 @@ button {
 
     .about-text {
         width: 100%;
-        padding: 0 8%;
+        padding: 0 3%;
     }
 
 }
